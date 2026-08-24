@@ -82,3 +82,12 @@ subscribeBtn.addEventListener("click", function () {
     }
 
 });
+let navItems = document.querySelectorAll("nav a");
+for (let i = 0; i < navItems.length; i++) {
+    navItems[i].addEventListener("click", function (event) {
+        event.preventDefault();
+        let categoryName = this.innerText; 
+       alert("You selected: " + categoryName);
+
+    });
+}
